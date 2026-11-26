@@ -1,0 +1,26 @@
+{
+  "id": "otterwiki",
+  "recipe": "otterwiki-v1",
+  "version": "2.27.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-otterwiki#readme",
+  "official": "https://github.com/redimp/otterwiki",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "An Otter Wiki",
+      "auth": "Ralph Thesen and contributors",
+      "descript": "Edit Markdown wiki pages and keep their revision history on the NAS.",
+      "important": "Use port 19159 on a trusted network and register your administrator first.",
+      "release_note": "Initial TOS package for An Otter Wiki 2.27.0."
+    },
+    "zh-cn": {
+      "name": "An Otter Wiki",
+      "auth": "Ralph Thesen 及贡献者",
+      "descript": "在 NAS 上编辑 Markdown Wiki 页面，并保留历史版本。",
+      "important": "请在可信网络使用 19159 端口，首先注册管理员。",
+      "release_note": "An Otter Wiki 2.27.0 的首个 TOS 安装包。"
+    }
+  }
+}
